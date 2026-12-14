@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1D3557">
+<title>Request a Consultation | ECOBASE Business &amp; Financial Advisory</title>
+<meta name="description" content="Request a free 15-minute consultation with ECOBASE Business &amp; Financial Advisory. Tell us about your business and we will contact you.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site" id="siteHeader">
+  <div class="glowline"></div>
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="ECOBASE home">
+      <svg viewBox="0 0 100 100" role="img" aria-label="ECOBASE mark"><rect x="0" y="0" width="100" height="100" rx="19" ry="19" fill="#E3C47A"/><g fill="#1D3557" transform="translate(36 65)"><path transform="scale(0.020094 -0.020094)" d="M188 1493H1227V1202H573V924H1188V633H573V291H1249V0H188Z"/></g></svg>
+      <span class="txt"><span class="name">ECOBASE</span><span class="sub">BUSINESS &amp; FINANCIAL ADVISORY</span></span>
+    </a>
+    <nav class="navbar" aria-label="Main">
+      <a class="link" href="index.html">Home</a>
+      <a class="link" href="services.html">Services</a>
+      <a class="link" href="index.html#how">How we work</a>
+      <a class="link" href="index.html#contact">Contact</a>
+      <a class="callbtn" href="consultation.html"><span class="long">Request a consultation</span><span class="short">Consult</span></a>
+    </nav>
+  </div>
+</header>
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">Request a consultation</p>
+    <h1>Tell us about your business</h1>
+    <p class="lead">Complete the short form below and our team will contact you to arrange a free 15-minute consultation. Your information is treated as strictly confidential.</p>
+  </div>
+</section>
+
+<section style="padding-top:clamp(30px,5vw,60px)">
+  <div class="wrap form-wrap">
+    <div>
+      <form class="consult" id="consultForm" novalidate>
+        <fieldset>
+          <legend>1. Your details</legend>
+          <div class="row">
+            <div class="field"><label for="fullName">Full name <span class="req">*</span></label><input type="text" id="fullName" name="fullName" autocomplete="name" required></div>
+            <div class="field"><label for="position">Position / role</label><input type="text" id="position" name="position" autocomplete="organization-title" placeholder="e.g. Owner, Manager"></div>
+          </div>
+          <div class="row">
+            <div class="field"><label for="phone">Phone / WhatsApp <span class="req">*</span></label><input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" required placeholder="e.g. 055 000 0000"></div>
+            <div class="field"><label for="email">Email address <span class="req">*</span></label><input type="email" id="email" name="email" autocomplete="email" required></div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>2. Your business</legend>
+          <div class="row">
+            <div class="field"><label for="company">Business / company name <span class="req">*</span></label><input type="text" id="company" name="company" autocomplete="organization" required></div>
+            <div class="field"><label for="industry">Industry / type of business</label><input type="text" id="industry" name="industry" placeholder="e.g. Retail, Logistics, Construction"></div>
+          </div>
+          <div class="row">
+            <div class="field"><label for="size">Number of employees</label>
+              <select id="size" name="size"><option value="">Select</option><option>Just me</option><option>2 to 5</option><option>6 to 20</option><option>21 to 50</option><option>More than 50</option></select></div>
+            <div class="field"><label for="records">How are your records kept today?</label>
+              <select id="records" name="records"><option value="">Select</option><option>Notebook / paper</option><option>Excel / spreadsheets</option><option>Accounting software</option><option>Mixed</option><option>Not well kept yet</option></select></div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>3. Services you are interested in</legend>
+          <div class="checks"><label class="opt"><input type="checkbox" name="services" value="Accounting & Financial Reporting"><span>Accounting &amp; Financial Reporting</span></label><label class="opt"><input type="checkbox" name="services" value="Taxation, Payroll & Compliance"><span>Taxation, Payroll &amp; Compliance</span></label><label class="opt"><input type="checkbox" name="services" value="Business Technology & Digital Solutions"><span>Business Technology &amp; Digital Solutions</span></label><label class="opt"><input type="checkbox" name="services" value="Business Advisory & Intelligence"><span>Business Advisory &amp; Intelligence</span></label><label class="opt"><input type="checkbox" name="services" value="Audit, Assurance & Risk Management"><span>Audit, Assurance &amp; Risk Management</span></label><label class="opt"><input type="checkbox" name="services" value="Not sure yet, I would like advice"><span>Not sure yet, I would like advice</span></label></div>
+        </fieldset>
+
+        <fieldset>
+          <legend>4. How should we reach you?</legend>
+          <div class="row">
+            <div class="field"><label for="method">Preferred contact method</label>
+              <select id="method" name="method"><option>Phone call</option><option>WhatsApp</option><option>Email</option></select></div>
+            <div class="field"><label for="besttime">Best time to reach you</label>
+              <select id="besttime" name="besttime"><option>Morning</option><option>Afternoon</option><option>Evening</option><option>Any time</option></select></div>
+          </div>
+          <div class="field"><label for="message">Briefly describe what you need help with</label><textarea id="message" name="message" placeholder="For example: we need monthly reports, want to set up a system for stock and sales, or need help with payroll."></textarea></div>
+        </fieldset>
+
+        <div class="actions">
+          <button class="btn navybtn" type="submit" id="sendEmail">Send request by email</button>
+          <button class="btn outline" type="button" id="sendWa">Send via WhatsApp</button>
+        </div>
+        <p class="small" style="margin:14px 0 0">Fields marked * are required. Your details are used only to respond to this request.</p>
+
+        <div class="sent" id="sentBox" role="status" aria-live="polite">
+          <b>Your request is ready to send.</b>
+          Your email app (or WhatsApp) should now open with your details filled in. Please press <b style="display:inline">Send</b> there to complete the request. If nothing opened, email us directly at
+          <a href="mailto:Ecobasebfa@gmail.com">Ecobasebfa@gmail.com</a> or call <a href="tel:+233553787938">055 378 7938</a>.
+        </div>
+      </form>
+    </div>
+
+    <aside class="aside-card">
+      <h3>What happens next</h3>
+      <ul>
+        <li>We review your request and contact you using your preferred method.</li>
+        <li>We hold a free 15-minute discovery conversation about your business, records and goals.</li>
+        <li>You receive a tailored quotation with the scope, deliverables and final fee.</li>
+      </ul>
+      <h3>Prefer to talk now?</h3>
+      <p>Call or WhatsApp<br><a href="tel:+233553787938">055 378 7938</a></p>
+      <p>Email<br><a href="mailto:Ecobasebfa@gmail.com">Ecobasebfa@gmail.com</a></p>
+      <p style="margin:0">Accra, Ghana<br>Mon&ndash;Fri 8:00 &ndash; 17:00<br>Sat 9:00 &ndash; 13:00 (by appointment)</p>
+    </aside>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="foot-mark">
+          <svg viewBox="0 0 100 100" role="img" aria-label="ECOBASE mark"><rect x="0" y="0" width="100" height="100" rx="19" ry="19" fill="#E3C47A"/><g fill="#1D3557" transform="translate(36 65)"><path transform="scale(0.020094 -0.020094)" d="M188 1493H1227V1202H573V924H1188V633H573V291H1249V0H188Z"/></g></svg>
+          <div><div style="color:#fff;font-weight:700;letter-spacing:.08em">ECOBASE</div><div style="font-size:10.5px;letter-spacing:.14em;color:var(--tile)">BUSINESS &amp; FINANCIAL ADVISORY</div></div>
+        </div>
+        <p style="margin-top:14px">Solid numbers. Strong foundations.<br>From Numbers to Better Decisions.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <p><a href="services.html#accounting">Accounting &amp; Financial Reporting</a></p>
+        <p><a href="services.html#tax">Taxation, Payroll &amp; Compliance</a></p>
+        <p><a href="services.html#digital">Business Technology &amp; Digital Solutions</a></p>
+        <p><a href="services.html#advisory">Business Advisory &amp; Intelligence</a></p>
+        <p><a href="services.html#audit">Audit, Assurance &amp; Risk Management</a></p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><a href="tel:+233553787938">055 378 7938</a></p>
+        <p><a href="mailto:Ecobasebfa@gmail.com">Ecobasebfa@gmail.com</a></p>
+        <p>Accra, Ghana</p>
+        <p><a href="consultation.html">Request a consultation</a></p>
+      </div>
+    </div>
+    <hr class="foot-rule">
+    <div class="foot-bot">
+      <span>&copy; 2026 ECOBASE Business &amp; Financial Advisory &middot; Accra, Ghana</span>
+      <span>Advisory services only. Not a statutory audit or independent assurance engagement.</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){var h=document.getElementById('siteHeader');function s(){if(h)document.documentElement.style.setProperty('--hdr',h.offsetHeight+'px')}s();addEventListener('resize',s);addEventListener('load',s)})();
+</script>
+<script>
+(function(){
+  var form=document.getElementById('consultForm'), box=document.getElementById('sentBox');
+  function val(n){var e=form.elements[n];return e&&e.value?e.value.trim():''}
+  function build(){
+    var sv=[].slice.call(form.querySelectorAll('input[name=services]:checked')).map(function(x){return x.value}).join(', ')||'Not specified';
+    return ['CONSULTATION REQUEST - ECOBASE','',
+      'Name: '+val('fullName'),'Position: '+(val('position')||'-'),
+      'Phone/WhatsApp: '+val('phone'),'Email: '+val('email'),'',
+      'Business: '+val('company'),'Industry: '+(val('industry')||'-'),
+      'Employees: '+(val('size')||'-'),'Records kept in: '+(val('records')||'-'),'',
+      'Services of interest: '+sv,'',
+      'Preferred contact: '+val('method')+' ('+val('besttime')+')','',
+      'Needs:',val('message')||'-'].join('\n');
+  }
+  function ok(){ if(!form.checkValidity()){form.reportValidity();return false} return true }
+  form.addEventListener('submit',function(e){
+    e.preventDefault(); if(!ok())return;
+    var subj='Consultation request - '+val('company');
+    box.classList.add('show'); box.scrollIntoView({behavior:'smooth',block:'nearest'});
+    location.href='mailto:Ecobasebfa@gmail.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(build());
+  });
+  document.getElementById('sendWa').addEventListener('click',function(){
+    if(!ok())return;
+    box.classList.add('show');
+    window.open('https://wa.me/233553787938?text='+encodeURIComponent(build()),'_blank','noopener');
+  });
+})();
+</script>
+</body>
+</html>
